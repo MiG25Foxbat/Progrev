@@ -2,3 +2,4 @@ step1: init
 step2: feature A 
 step3: BUG INTRODUCED 
 step4: feature B 
+step5: cleanup 
